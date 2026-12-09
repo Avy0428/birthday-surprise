@@ -2,19 +2,35 @@
 const CONFIG = {
   birthdayPassword: "20071211",
   photoPath: "images/childhood.jpg",
-  birthdayWish: "拼好了！那时候的你，已经这么可爱啦。\n愿新的一岁也有很多值得珍藏的瞬间。",
-  letterTitle: "致我最好的朋友",
+  birthdayWish: "拼好了！",
+  letterTitle: "致我最好的鬼鬼",
   letterBody: `生日快乐！
 
-很开心能够认识你，也很开心能够和你一起经历那么多有趣的事情。
+这应该是我给你写的第一个小作文，不出意外的话也是我第一次给人写小作文，
 
-希望新的一岁，你能够一直开心，遇到喜欢的事情，成为自己想成为的人。
+我一直觉得关系好藏在动作里，所以很少用写信抒发感情。
 
-未来还有很多值得期待的日子，希望我们也能一起留下更多美好的回忆。
+又过去了一年，这一年也发生了很多，
 
-愿你平安、快乐，永远拥有属于自己的小小幸福。
+和你一起跟wgq他们跨年，一起经历高考前情绪崩溃的时刻，一起上课刷抖音，包括高考完你来渭南找我玩…
 
-生日快乐！`
+后半年大家也去了不同的地方，但是我们之间的交流好像还是跟做同桌的时候一样，
+
+该闹闹该骂骂，并没有因为距离改变。
+
+你还是那个细节，细心的小男孩，会一秒猜出我的想法，所以给你的惊喜好像都不那么惊喜了，
+
+但是被人看穿好像也有点爽了，起码证明我们都很了解对方。
+
+最后呢回到这封信的主题，生日快乐！
+
+19岁的张宸齐，希望你能在这个最有生命力的青春时刻，放肆大胆的做自己喜欢的事，
+
+少考虑别人，多想想自己，遵从自己内心的选择去享受每一天！
+
+无论什么时候我都会支持你 陪着你！
+
+天天开心！！
 };
 
 const stages = [...document.querySelectorAll(".stage")];
@@ -138,7 +154,7 @@ document.querySelector("#letter-body").textContent = CONFIG.letterBody;
 function expandLetter() {
   letterPaper.classList.add("expanded");
   letterPaper.setAttribute("aria-hidden", "false");
-  letterHint.textContent = "愿这封信，陪你记住今天的温柔。";
+  letterHint.textContent = "open it！！！";
 }
 letterPrompt.addEventListener("click", expandLetter);
 letterPaper.addEventListener("click", event => {
