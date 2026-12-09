@@ -30,7 +30,7 @@ const CONFIG = {
 
 无论什么时候我都会支持你 陪着你！
 
-天天开心！！
+天天开心！！`
 };
 
 const stages = [...document.querySelectorAll(".stage")];
