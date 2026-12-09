@@ -144,7 +144,7 @@ openEnvelope.addEventListener("click", () => {
   window.setTimeout(() => {
     envelope.classList.add("opened");
     letterPrompt.hidden = false;
-    letterHint.textContent = "信纸已经抽出来啦，点一下，读读里面的话。";
+    letterHint.textContent = "信纸已经抽出来啦";
   }, 750);
 });
 
