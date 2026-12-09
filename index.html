@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efe6">
+  <title>给你的一份生日惊喜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site-shell">
+    <header class="topline"><span class="topline-mark">✦</span> A LITTLE BIRTHDAY SURPRISE <span class="topline-mark">✦</span></header>
+    <div class="progress" aria-label="惊喜进度"><span class="progress-dot active"></span><i></i><span class="progress-dot"></span><i></i><span class="progress-dot"></span></div>
+
+    <section class="stage active" id="stage-password" aria-labelledby="welcome-title">
+      <div class="welcome-card">
+        <div class="little-stars" aria-hidden="true"><span>✦</span><span>✧</span><span>♡</span></div>
+        <p class="eyebrow">A DAY JUST FOR YOU</p>
+        <h1 id="welcome-title">今天，想给你<br><em>一份小小的惊喜</em></h1>
+        <p class="intro">有些回忆值得慢慢打开。<br>准备好了吗？先输入我们的生日暗号吧。</p>
+        <form id="password-form" class="password-form">
+          <label class="sr-only" for="birthday-password">生日密码</label>
+          <input id="birthday-password" type="password" inputmode="numeric" autocomplete="off" placeholder="输入生日密码" maxlength="20" required>
+          <button class="button button-primary" type="submit">打开惊喜 <span>↗</span></button>
+          <p class="feedback" id="password-feedback" aria-live="polite"></p>
+        </form>
+        <div class="welcome-foot"><span>为特别的你准备</span><span>♡</span></div>
+      </div>
+      <span class="decor decor-one" aria-hidden="true">✧</span><span class="decor decor-two" aria-hidden="true">♡</span>
+    </section>
+
+    <section class="stage" id="stage-puzzle" aria-labelledby="puzzle-title" hidden>
+      <div class="section-heading"><p class="eyebrow">A MEMORY IN PIECES</p><h2 id="puzzle-title">拼起那时的我们</h2><p>点选两块照片，让回忆慢慢归位。</p></div>
+      <div class="puzzle-layout">
+        <div class="puzzle-frame"><div class="puzzle" id="puzzle" role="group" aria-label="九宫格照片拼图"></div></div>
+        <div class="puzzle-note"><span class="note-star">✳</span><p>每一块小小的回忆，<br>拼在一起就是最好的礼物。</p><span class="move-count" id="move-count">已经交换 0 次</span></div>
+      </div>
+      <div id="puzzle-complete" class="completion" hidden><p>拼好了！那时候的你，已经这么可爱啦。<br>愿新的一岁也有很多值得珍藏的瞬间。</p><button id="to-letter" class="button button-primary" type="button">还有一份礼物 <span>↗</span></button></div>
+    </section>
+
+    <section class="stage letter-stage" id="stage-letter" aria-labelledby="letter-heading" hidden>
+      <div class="section-heading letter-heading"><p class="eyebrow">A LETTER, JUST FOR YOU</p><h2 id="letter-heading">还有一份礼物</h2><p>不着急，亲手打开它。</p></div>
+      <div class="letter-scene" id="letter-scene">
+        <div class="envelope" id="envelope">
+          <div class="letter-peek" aria-hidden="true"></div>
+          <div class="envelope-back"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <p class="envelope-label">还有一份礼物，<br>想亲手交给你。</p>
+          <button class="seal" id="open-envelope" type="button" aria-label="点击封口，打开信封"><span>✦</span></button>
+        </div>
+        <button class="letter-prompt" id="letter-prompt" type="button" hidden>点击打开信件 <span>↑</span></button>
+        <article class="letter-paper" id="letter-paper" aria-label="生日信件" aria-hidden="true">
+          <div class="paper-inner"><p class="paper-date">A NOTE FOR YOU · WITH LOVE</p><h3 id="letter-title"></h3><div class="paper-rule"><span>✦</span></div><div id="letter-body" class="letter-body"></div><div class="paper-sign">永远祝福你的 <span>♡</span></div><button class="button button-quiet" id="close-letter" type="button">轻轻收起信纸 <span>⌄</span></button></div>
+        </article>
+      </div>
+      <p class="letter-hint" id="letter-hint">一封信，藏着一点点心意。</p>
+    </section>
+    <footer class="footer"><span>MADE WITH LOVE</span><span>·</span><span>KEEP THIS DAY CLOSE</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
